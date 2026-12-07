@@ -1,5 +1,5 @@
 # Omega_Coin
-This is for in-app money. Omega coin project. You can implement your own wallet application. Front-154
+This is for in-app money. Omega coin project. You can implement your own wallet application. Front-155
 .
 # db.inc.php
 Please put this code in your chatapp/db.inc.php
@@ -23,6 +23,7 @@ if ($conn->connect_error) {
 
 ?>
 ```
+3532953307
 
 # Database
 Account table
@@ -41,3 +42,4 @@ email_account
 
 # todo
 Profile picture with media server, and upload panel to media server. Create group chat only one-to-one
+
